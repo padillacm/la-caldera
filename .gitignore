@@ -1,0 +1,8 @@
+# Motor (se descarga aparte) y caché de Godot
+motor/
+.godot/
+__pycache__/
+# Partidas
+caldera.json*
+# Imágenes sueltas de trabajo: muestran partes de la historia
+/*.png
